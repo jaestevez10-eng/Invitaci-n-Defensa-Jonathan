@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101a2a">
+<title>Invitación | Defensa de tesis – Jonathan Estevez</title>
+<style>
+:root{--navy:#101a2a;--navy2:#17263b;--gold:#d6b36a;--cream:#f7f3e9;--muted:#c9c6bd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--cream);font-family:Georgia,'Times New Roman',serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:linear-gradient(rgba(214,179,106,.2) 1px,transparent 1px),linear-gradient(90deg,rgba(214,179,106,.2) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+.wrap{width:min(920px,92%);margin:auto;padding:38px 0 60px}.topline{display:flex;justify-content:center;align-items:center;gap:14px;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase}.topline:before,.topline:after{content:"";height:1px;width:48px;background:var(--gold);opacity:.7}
+.hero{min-height:86vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;padding:45px 20px}
+.seal{width:76px;height:76px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:31px;margin:38px 0 25px;position:relative}.seal:after{content:"";position:absolute;inset:6px;border:1px solid rgba(214,179,106,.45);border-radius:50%}
+.eyebrow{font:12px Arial,sans-serif;letter-spacing:3px;color:var(--muted);text-transform:uppercase;margin:0 0 18px}
+h1{font-size:clamp(42px,8vw,76px);font-weight:400;line-height:1.04;margin:0;color:var(--cream)}h1 span{color:var(--gold);font-style:italic}
+.subtitle{font:14px Arial,sans-serif;letter-spacing:2px;color:var(--muted);margin:22px 0 34px;text-transform:uppercase}
+.rule{height:1px;width:100px;background:var(--gold);margin:0 auto 28px}
+.intro{font-size:19px;line-height:1.7;max-width:650px;color:#e7e1d4;margin:0 auto 30px}
+.btn{border:1px solid var(--gold);background:transparent;color:var(--gold);padding:15px 25px;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:.25s}.btn:hover{background:var(--gold);color:var(--navy)}
+.scroll{position:absolute;bottom:24px;color:var(--muted);font:10px Arial,sans-serif;letter-spacing:3px}
+section{padding:70px 0;text-align:center}.kicker{color:var(--gold);font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;margin-bottom:18px}h2{font-weight:400;font-size:clamp(29px,5vw,43px);margin:0 0 22px}.bodycopy{font-size:17px;line-height:1.8;color:#d8d5cd;max-width:700px;margin:auto}
+.topic{margin:34px auto 0;padding:28px;border-top:1px solid rgba(214,179,106,.5);border-bottom:1px solid rgba(214,179,106,.5);max-width:720px;color:var(--cream);font-size:20px;line-height:1.55}
+.details{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:38px auto 0;max-width:780px}
+.detail{padding:26px 14px;border:1px solid rgba(214,179,106,.4);background:rgba(255,255,255,.025)}.detail .symbol{font-size:22px;color:var(--gold);margin-bottom:13px}.detail label{display:block;font:10px Arial,sans-serif;letter-spacing:2px;color:var(--gold);text-transform:uppercase;margin-bottom:10px}.detail strong{font-size:17px;font-weight:400;line-height:1.5}
+.note{margin:36px auto 0;color:var(--muted);font:12px Arial,sans-serif;letter-spacing:1px}
+.closing{background:var(--navy2);padding:55px 25px;margin-top:35px;border:1px solid rgba(214,179,106,.35)}.closing p{font-size:19px;line-height:1.7;max-width:620px;margin:0 auto 25px}.signature{font-size:25px;color:var(--gold);font-style:italic}
+footer{text-align:center;padding:45px 0 0;color:#999a9b;font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.hidden-content{display:none}.fade{animation:fade .8s ease both}@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media(max-width:650px){.details{grid-template-columns:1fr}.detail{padding:20px}.hero{min-height:90vh}.intro{font-size:17px}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="topline">Un logro, una nueva etapa</div>
+  <header class="hero">
+    <p class="eyebrow">Invitación especial</p>
+    <div class="seal">✦</div>
+    <h1>Jonathan<br><span>Estevez</span></h1>
+    <p class="subtitle">Ingeniería Civil · UNACH</p>
+    <div class="rule"></div>
+    <p class="intro">Con mucha alegría, quiero invitarte a compartir conmigo uno de los momentos más importantes de mi formación profesional: la defensa de mi trabajo de titulación.</p>
+    <button class="btn" onclick="document.getElementById('invitacion').scrollIntoView({behavior:'smooth'})">Descubrir invitación ↓</button>
+    <div class="scroll">DESLIZA PARA CONTINUAR</div>
+  </header>
+
+  <section id="invitacion">
+    <div class="kicker">El camino recorrido</div>
+    <h2>Todo esfuerzo construye<br><span style="color:var(--gold);font-style:italic">grandes logros.</span></h2>
+    <p class="bodycopy">Después de meses de aprendizaje, investigación y dedicación, ha llegado el momento de presentar el resultado de este camino. Será un honor contar con tu presencia y compartir contigo este día tan especial.</p>
+    <div class="topic">“Análisis del consumo horario de agua potable en la parroquia Lloa”</div>
+  </section>
+
+  <section>
+    <div class="kicker">Acompáñame</div>
+    <h2>Detalles del evento</h2>
+    <p class="bodycopy">Tu presencia hará aún más especial este momento.</p>
+    <div class="details">
+      <div class="detail"><div class="symbol">◷</div><label>Fecha</label><strong>Miércoles<br>2 de diciembre de 2026</strong></div>
+      <div class="detail"><div class="symbol">◴</div><label>Hora</label><strong>11:30 a. m.</strong></div>
+      <div class="detail"><div class="symbol">⌖</div><label>Lugar</label><strong>Auditorio de<br>Ingeniería Civil</strong></div>
+    </div>
+    <p class="note">CÓDIGO DE VESTIMENTA · SEMIFORMAL</p>
+  </section>
+
+  <section>
+    <div class="closing">
+      <div class="kicker">Gracias por ser parte de mi historia</div>
+      <p>Los momentos importantes se vuelven inolvidables cuando se comparten con las personas que apreciamos. ¡Espero contar contigo!</p>
+      <div class="signature">Jonathan Alexander Estevez Benitez</div>
+    </div>
+  </section>
+  <footer>Defensa de trabajo de titulación · Ingeniería Civil · UNACH</footer>
+</main>
+</body>
+</html>
